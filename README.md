@@ -1,0 +1,27 @@
+# Quote of the Day App
+
+This is a full-stack application built using FastAPI (backend) and React (frontend). It displays a random quote using an API.
+
+## Backend Setup
+
+1. Navigate to backend folder
+2. Create virtual environment:
+   python -m venv venv
+3. Activate it:
+   venv\Scripts\activate
+4. Install dependencies:
+   pip install -r requirements.txt
+5. Run server:
+   uvicorn main:app --reload
+
+## Frontend Setup
+
+1. Navigate to frontend folder
+2. Install dependencies:
+   npm install
+3. Run the app:
+   npm run dev
+
+## API Endpoint
+
+http://localhost:8000/quote

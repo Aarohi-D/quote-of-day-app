@@ -22,6 +22,7 @@ This is a full-stack application built using FastAPI (backend) and React (fronte
 3. Run the app:
    npm run dev
 
-## API Endpoint
-
-http://localhost:8000/quote
+## Features
+- Fetch and display random quotes
+- REST API integration
+- Responsive UI

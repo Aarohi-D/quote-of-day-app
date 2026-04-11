@@ -1,6 +1,6 @@
 # Quote of the Day App
 
-This is a full-stack application built using FastAPI (backend) and React (frontend). It displays a random quote using an API.
+This is a full-stack application built using FastAPI (backend) and React (frontend). It displays a random quote using an API. Built using **Cursor IDE** for rapid development.
 
 ## Backend Setup
 
